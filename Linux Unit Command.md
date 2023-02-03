@@ -25,7 +25,7 @@
 - `ps -ef` แสดงรายการ Process
 - `kill -9 <PID>` ปิด Process
 ## Network
-- `ifconfig` แสดงข้อมูล Network
+- `ip a` แสดงข้อมูล Network
 - `ping <ip>` ทดสอบการเชื่อมต่อ
 - `netstat -tulpn` แสดงข้อมูล Network
 - `wget <url>` ดาวน์โหลดไฟล์
