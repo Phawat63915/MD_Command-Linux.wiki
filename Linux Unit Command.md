@@ -18,6 +18,9 @@
 - `tail -f <filename>` อ่านข้อมูลของไฟล์ แบบต่อเนื่อง
 - `less <filename>` อ่านข้อมูลของไฟล์ แบบต่อเนื่อง
 - `head -n 10 <filename>` อ่านข้อมูลของไฟล์ แบบต่อเนื่อง
+- `nl <filename>` อ่านข้อมูลของไฟล์ แบบต่อเนื่อง
+- `od <filename>` อ่านข้อมูลของไฟล์ แบบต่อเนื่อง
+- `more <filename>` อ่านข้อมูลของไฟล์ แบบต่อเนื่อง
 ## Search File
 - `find <foldername> -name <filename>` ค้นหาไฟล์
 - `grep <keyword> <filename>` ค้นหาข้อมูลในไฟล์
