@@ -1,0 +1,152 @@
+WEBSITE: http://www.vim.org/  
+DOCUMENTATION: https://vim.sourceforge.io/docs.php
+
+**Cursor movement**
+- <kbd>h</kbd> move left
+- <kbd>j</kbd> move down
+- <kbd>k</kbd> move up
+- <kbd>l</kbd> move right
+- <kbd>w</kbd> jump by start of words (punctuation considered words)
+- <kbd>W</kbd> jump by words (spaces separate words)
+- <kbd>e</kbd> jump to end of words (punctuation considered words)
+- <kbd>E</kbd> jump to end of words (no punctuation)
+- <kbd>b</kbd> jump backward by words (punctuation considered words)
+- <kbd>B</kbd> jump backward by words (no punctuation)
+- <kbd>ge</kbd> jump backward to end of words
+- <kbd>0</kbd> (zero) start of line
+- <kbd>^</kbd> first non-blank character of line
+- <kbd>$</kbd> end of line
+- <kbd>-</kbd> move line upwards, on the first non blank character
+- <kbd>+</kbd> move line downwards, on the first non blank character
+- <kbd>ENTER</kbd> move line downwards, on the first non blank character
+- <kbd>gg</kbd> go to first line
+- <kbd>G</kbd> go to last line
+- <kbd>ngg</kbd> go to line n
+- <kbd>nG</kbd> go To line n
+- <kbd>:n</kbd> go To line n
+- <kbd>)</kbd> move the cursor forward to the next sentence.
+- <kbd>(</kbd> move the cursor backward by a sentence.
+- <kbd>{</kbd> move the cursor a paragraph backwards
+- <kbd>}</kbd> move the cursor a paragraph forwards
+- <kbd>]]</kbd> move the cursor a section forwards or to the next {
+- <kbd>[[</kbd> move the cursor a section backwards or the previous {
+- <kbd>CTRL</kbd>-<kbd>f</kbd> move the cursor forward by a screen of text
+- <kbd>CTRL</kbd>-<kbd>b</kbd> move the cursor backward by a screen of text
+- <kbd>CTRL</kbd>-<kbd>u</kbd> move the cursor up by half a screen
+- <kbd>CTRL</kbd>-<kbd>d</kbd> move the cursor down by half a screen
+- <kbd>H</kbd> move the cursor to the top of the screen.
+- <kbd>M</kbd> move the cursor to the middle of the screen.
+- <kbd>L</kbd> move the cursor to the bottom of the screen.
+- <kbd>fx</kbd> search line forward for 'x'
+- <kbd>Fx</kbd> search line backward for 'x'
+- <kbd>tx</kbd> search line forward before 'x'
+- <kbd>Tx</kbd> search line backward before 'x'
+
+**Bookmark**
+- <kbd>:marks</kbd> list all the current marks 
+- <kbd>ma</kbd> make a bookmark named a at the current cursor position
+- <kbd>`a</kbd> go to position of bookmark a
+- <kbd>'a</kbd> go to the line with bookmark a
+- <kbd>`.</kbd> go to the line that you last edited
+
+**Insert mode**
+- <kbd>i</kbd> start insert mode at cursor
+- <kbd>I</kbd> insert at the beginning of the line
+- <kbd>a</kbd> append after the cursor
+- <kbd>A</kbd> append at the end of the line
+- <kbd>o</kbd> open (append) blank line below current line
+- <kbd>O</kbd> open blank line above current line
+- <kbd>Esc</kbd> exit insert mode
+
+**Editing**
+- <kbd>r</kbd> replace a single character (does not use insert mode)
+- <kbd>R</kbd> enter Insert mode, replacing characters rather than inserting
+- <kbd>J</kbd> join line below to the current one
+- <kbd>cc</kbd> change (replace) an entire line
+- <kbd>cw</kbd> change (replace) to the end of word
+- <kbd>C</kbd> change (replace) to the end of line
+- <kbd>ct'</kbd> change (replace) until the ' character (can change ' for any character)
+- <kbd>s</kbd> delete character at cursor and substitute text
+- <kbd>S</kbd> delete line at cursor and substitute text (same as cc)
+- <kbd>xp</kbd> transpose two letters (delete and paste, technically)
+- <kbd>u</kbd> undo
+- <kbd>CTRL</kbd>-<kbd>r</kbd> redo
+- <kbd>.</kbd> repeat last command
+- <kbd>~</kbd> switch case
+- <kbd>g~iw</kbd> switch case of current word
+- <kbd>gUiw</kbd> make current word uppercase
+- <kbd>guiw</kbd> make current word lowercase
+- <kbd>gU$</kbd> make uppercase until end of line
+- <kbd>gu$</kbd> make lowercase until end of line
+- <kbd>>></kbd> indent line one column to right
+- <kbd><<</kbd> indent line one column to left
+- <kbd>==</kbd> auto-indent current line
+- <kbd>ddp</kbd> swap current line with next
+- <kbd>ddkp</kbd> swap current line with previous
+- <kbd>:%retab</kbd> fix spaces / tabs issues in whole file
+- <kbd>:r [name]</kbd> insert the file [name] below the cursor.
+- <kbd>:r !{cmd}</kbd> execute {cmd} and insert its standard output below the cursor.
+
+**Deleting Text**
+<kbd>x</kbd>delete current character
+<kbd>X</kbd>delete previous character
+<kbd>dw</kbd>delete the current word
+<kbd>dd</kbd>delete (cut) a line
+<kbd>dt'</kbd>delete until the next ' character on the line (replace ' by any character)
+<kbd>D</kbd>delete from cursor to end of line
+<kbd>:[range]d</kbd>delete [range] lines
+
+**Copy and Paste Text**
+<kbd>yw</kbd>yank word
+<kbd>yy</kbd>yank (copy) a line
+<kbd>2yy</kbd>yank 2 lines
+<kbd>y$</kbd>yank to end of line
+<kbd>p</kbd>put (paste) the clipboard after cursor/current line
+<kbd>P</kbd>put (paste) before cursor/current line
+<kbd>:set paste</kbd>avoid unexpected effects in pasting
+<kbd>:registers</kbd>display the contents of all registers
+<kbd>"xyw</kbd>yank word into register x
+<kbd>"xyy</kbd>yank line into register x
+<kbd>:[range]y x</kbd>yank [range] lines into register x
+<kbd>"xp</kbd>put the text from register x after the cursor
+<kbd>"xP</kbd>put the text from register x before the cursor
+<kbd>"xgp</kbd>just like "p", but leave the cursor just after the new text
+<kbd>"xgP</kbd>just like "P", but leave the cursor just after the new text
+<kbd>:[line]put x</kbd>put the text from register x after [line]
+
+**Macros**
+<kbd>qa</kbd>start recording macro 'a'
+<kbd>q</kbd>end recording macro
+<kbd>@a</kbd>replay macro 'a'
+<kbd>@:</kbd>replay last command
+
+**Visual Mode**
+<kbd>v</kbd>start visual mode, mark lines, then do command (such as y-yank)
+<kbd>V</kbd>start linewise visual mode
+<kbd>o</kbd>move to other end of marked area
+<kbd>U</kbd>upper case of marked area
+<kbd>CTRL-v</kbd>start visual block mode
+<kbd>O</kbd>move to other corner of block
+<kbd>aw</kbd>mark a word
+<kbd>ab</kbd>a () block (with braces)
+<kbd>ab</kbd>a {} block (with brackets)
+<kbd>ib</kbd>inner () block
+<kbd>ib</kbd>inner {} block
+<kbd>Esc</kbd>exit visual mode
+
+Visual mode commands
+<kbd>></kbd>shift right
+<kbd><</kbd>shift left
+<kbd>c</kbd>change (replace) marked text
+<kbd>y</kbd>yank (copy) marked text
+<kbd>d</kbd>delete marked text
+<kbd>~</kbd>switch case
+
+Visual mode shortcuts
+<kbd>v%</kbd>selects matching parenthesis
+<kbd>vi{</kbd>selects matching curly brace
+<kbd>vi"</kbd>selects text between double quotes
+<kbd>vi'</kbd>selects text between single quotes
+
+**Spelling**
+
