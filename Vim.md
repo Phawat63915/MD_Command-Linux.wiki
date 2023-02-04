@@ -244,4 +244,229 @@ Visual mode shortcuts
 - <kbd>(leader) ch</kbd> open cheat sheet for word under the cursor
 
 **Plugins > Gist**
+- <kbd>:Gist</kbd> post whole text to gist
+- <kbd>:Gist XXXXX</kbd> get gist XXXXX
+- <kbd>:Gist -l</kbd> list my gists
+
+**Plugins > Gundo**
 - <kbd>:GundoToggle</kbd> show undo tree
+
+**Plugins > Lustyjuggler**
+- <kbd>:LustyFile</kbd> fuzzy file finder
+
+**Plugins > Nerdcommenter**
+
+- <kbd>LEADER cc</kbd> comment out line(s)
+- <kbd>LEADER c<space></kbd> toggle the comment state of the selected line(s)
+
+
+**Plugins > NerdTree**
+
+
+- <kbd>:NERDTreeToggle</kbd> show / hide file browser
+- <kbd>:NERDTreeFind</kbd> show current file in file browser
+- <kbd>:Bookmark name</kbd> bookmark the current node as "name"
+
+FILE
+
+- <kbd>o</kbd> open in prev window
+- <kbd>go</kbd> preview
+- <kbd>t</kbd> open in new tab
+- <kbd>T</kbd> open in new tab silently
+- <kbd>i</kbd> open split
+- <kbd>gi</kbd> preview split
+- <kbd>s</kbd> open vsplit
+- <kbd>gs</kbd> preview vsplit
+
+DIRECTORY
+
+- <kbd>o</kbd> open & close node
+- <kbd>O</kbd> recursively open node
+- <kbd>x</kbd> close parent of node
+- <kbd>X</kbd> close all child nodes of current node recursively
+- <kbd>e</kbd> explore selected dir
+
+BOOKMARK
+
+- <kbd>o</kbd> open bookmark
+- <kbd>t</kbd> open in new tab
+- <kbd>T</kbd> open in new tab silently
+- <kbd>D</kbd> delete bookmark
+
+TREE NAVIGATION
+
+- <kbd>P</kbd> go to root
+- <kbd>p</kbd> go to parent
+- <kbd>K</kbd> go to first child
+- <kbd>J</kbd> go to last child
+- <kbd>CTRL-j</kbd> go to next sibling
+- <kbd>CTRL-k</kbd> go to prev sibling
+
+FILESYSTEM
+
+- <kbd>C</kbd> change tree root to the selected dir
+- <kbd>u</kbd> move tree root up a dir
+- <kbd>U</kbd> move tree root up a dir but leave old root open
+- <kbd>r</kbd> refresh cursor dir
+- <kbd>R</kbd> refresh current root
+- <kbd>m</kbd> show menu
+- <kbd>cd</kbd> change the CWD to the selected dir
+
+TREE FILTERING
+
+- <kbd>I</kbd> hidden files
+- <kbd>f</kbd> file filters
+- <kbd>F</kbd> files
+- <kbd>B</kbd> bookmarks
+
+OTHER
+
+- <kbd>q</kbd> close the NERDTree window
+- <kbd>A</kbd> zoom (maximize-minimize) the NERDTree window
+- <kbd>?</kbd> toggle help
+
+**Plugins > Sparkup**
+<kbd>CTRL-e</kbd> execute sparkup (zen coding expansion)
+<kbd>CTRL-n</kbd> jump to the next empty tag / attribute
+
+**Plugins > Surround**
+- <kbd>cs'"</kbd> change surrounding quotes to double-quotes
+- <kbd>cs(}</kbd> change surrounding parens to braces 
+- <kbd>cs({</kbd> change surrounding parens to braces with space
+- <kbd>ds'</kbd> delete surrounding quotes
+- <kbd>dst</kbd> delete surrounding tags
+- <kbd>ysiw[</kbd> surround inner word with brackets
+- <kbd>vees'</kbd> surround 2 words (ee) with quotes '
+
+**Plugins > Tagbar**
+
+- <kbd>:Tabularize /,</kbd> line the selected lines up on the commas
+
+**Plugins > Taglist**
+- <kbd>:TlistToggle</kbd> open / close taglist window
+- <kbd>ENTER</kbd> jump to tag or file
+- <kbd>SPACE</kbd> display the tag prototype
+
+**Plugins > Unimpaired**
+- <kbd>[space</kbd> new line above
+- <kbd>]space</kbd> new line below
+- <kbd>[e</kbd> exchange line above
+- <kbd>]e</kbd> exchange line below
+- <kbd>[x</kbd> XML encode
+- <kbd>]x</kbd> XML decode (with htmlentities)
+- <kbd>[q</kbd> jump to previous quickfix item
+- <kbd>]q</kbd> jump to next quickfix item
+- <kbd>[Q</kbd> jump to first quickfix item
+- <kbd>]Q</kbd> jump to last quickfix item
+
+**plugins > vim-fugitive**
+- <kbd>:Git</kbd> run a git command
+- <kbd>:Gstatus</kbd> git status : - to (un)stage , p to patch, C to commit
+- <kbd>:Gcommit</kbd> git commit
+- <kbd>:Gread</kbd> empty the buffer and revert to the last commit
+- <kbd>:Gwrite</kbd> write the current file and stage the results
+- <kbd>:Gmove</kbd> git mv
+- <kbd>:Gremove</kbd> git rm
+- <kbd>:Glog</kbd> git log
+- <kbd>:Gdiff</kbd> perform a vimdiff against the current file of a certain revision
+- <kbd>:Gblame</kbd> open blame information in a scroll bound vertical splitt
+- <kbd>:Gbrowse</kbd> open github
+
+**plugins > vim-gitgutter**
+- <kbd>:Mm</kbd> preview markdown document in webbrowser
+
+**plugins > vim-peepopen**
+<kbd>LEADEF</kbd> popen the current directory with the peepopen application (fuzzy search)
+
+**plugins > vim-symfony**
+- <kbd>:Sview</kbd> open template file
+- <kbd>:Saction</kbd> open action file
+- <kbd>:Smodel</kbd> open model file
+- <kbd>:Sfilter</kbd> open filter file
+- <kbd>:Sform</kbd> open form file
+- <kbd>:Spartial</kbd> open partial file / write selected content in partial + include
+- <kbd>:Scomponent</kbd> open component file / write selected content in component + include
+- <kbd>:Salternate</kbd> open alternate model file (class - table class)
+- <kbd>:Symfony</kbd> execute task
+
+<!-- **Personal .vimrc**
+<leader>ev          edit vimrc file
+<leader>sv          reload vimrc file
+<leader>sh          show syntax highlighting groups for word under cursor
+
+<space>             page down
+jj                  exit insertion mode
+<leader>q           close the current window
+
+<leader>/           clear the search register
+
+<leader>h           toggle hidden characters 
+
+<leader>W           strip all trailing whitespace
+
+CTRL-h              go to left window
+CTRL-j              go to down window
+CTRL-k              go to top window
+CTRL-l              go to right window
+<leader>w           open vertical split window and activate
+
+%%                  will expand to current directory
+<leader>ew          open file from current directory
+<leader>es          open file in split window from current directory
+<leader>cd          change directory to parent dir of current file
+##                  will expand to webroot
+
+:Wrap               wrap text
+<F2>                toggle wrapped text
+
+<F3>                toggle spell check
+
+<F4>                toggle light/dark background
+
+<F5>                underline with dashes
+<F6>                underline with double lines
+
+<leader><up>        bubble line(s) up
+<leader><down>      bublle line(s) down
+
+:Ltag               load tags file
+:Project            cd to project and load tags file
+<leader>t           show current tag for word under cursor
+<leader>st          show current tag for word under cursor in split window
+<leader>tj          show current tag list for word under cursor
+<leader>stj         show current tag list for word under cursor in split window
+
+CTRL-<space>        show omnicomplete menu
+
+<leader>b           surround with strong tags
+<leader>i           surround with em tags
+
+CTRL-p              generate PHP DOC
+
+<leader>a           run Ack
+
+<leader>md          preview markdown
+
+<leader>s           preview in safari
+
+<leader>x           colorpicker
+
+<leader>n           toggle Nerdtree
+<leader>N           close Nerdtree
+<leader>f           find current file in Nerdtree
+
+<leader>l           toggle Taglist
+<leader>L           close Taglist
+
+<leader>ph          set filetype to php.html
+<leader>r           reload all snipmate snippets
+
+CTRL-<tab>          switch between buffers
+
+CTRL-y              go to next tag of attribute in sparkup plugin
+
+<leader>g           toggle Gundo window
+
+IMG<CR>             show image browser to insert image tag with src, width and height
+b                   insert image tag with dimensions from NERDTree 
+                    (http://stackoverflow.com/questions/5707925/vim-image-placement) -->
