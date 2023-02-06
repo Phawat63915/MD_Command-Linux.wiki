@@ -1,3 +1,8 @@
+
+> **Note:** ดูเพิ่มเติมเกี่ยวกับคำสั่ง Linux ที่ [ss64.com](https://ss64.com/bash/)
+
+<!-- [Linux Command Line Cheat Sheet](https://www.cheatography.com/davechild/cheat-sheets/linux-command-line/)** -->
+
 ## File / Directory
 - `ls -a` หรือ `ll` แสดงรายการไฟล์และโฟลเดอร์
 - `cp` คัดลอก ไฟล์ หรือ โฟลเดอร์
