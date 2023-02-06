@@ -13,7 +13,7 @@
 - `mkdir <new_folder_name>` สร้างโฟลเดอร์
 ## Create File / Edit File
 - `nano <filename>` สร้างไฟล์และแก้ไข
-- `vim <filename>` สร้างไฟล์และแก้ไข
+- [`vi <filename>`](google.com) สร้างไฟล์และแก้ไข
 ## Disk Usage / Space / Check
 - `df -h` แสดงพื้นที่ใช้งานของแต่ละไดรฟ์
 - `du -sh <foldername>` แสดงพื้นที่ใช้งานของโฟลเดอร์
