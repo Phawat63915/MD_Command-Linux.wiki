@@ -16,7 +16,7 @@
 
 ## Create File / Edit File
 - `nano <filename>` สร้างไฟล์และแก้ไข
-- [`vi <filename>`](./Linux-Unit-Command/Commands/Vim.md) สร้างไฟล์และแก้ไข
+- [`vi <filename>`](./Linux-Unit-Command/Commands/Vim) สร้างไฟล์และแก้ไข
 
 
 
