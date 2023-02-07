@@ -1,6 +1,10 @@
 WEBSITE: http://www.vim.org/  
 DOCUMENTATION: https://vim.sourceforge.io/docs.php
 
+# RESOURCES
+- [Vim Adventures](https://vim-adventures.com/)
+
+# ALL THE COMMANDS
 **Cursor movement**
 - <kbd>h</kbd> move left
 - <kbd>j</kbd> move down
