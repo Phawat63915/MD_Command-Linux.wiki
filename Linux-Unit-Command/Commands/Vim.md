@@ -6,6 +6,7 @@ DOCUMENTATION: https://vim.sourceforge.io/docs.php
 
 # ALL THE COMMANDS
 **Cursor movement**
+---
 - <kbd>h</kbd> move left
 - <kbd>j</kbd> move down
 - <kbd>k</kbd> move up
@@ -47,6 +48,7 @@ DOCUMENTATION: https://vim.sourceforge.io/docs.php
 - <kbd>Tx</kbd> search line backward before 'x'
 
 **Bookmark**
+---
 - <kbd>:marks</kbd> list all the current marks 
 - <kbd>ma</kbd> make a bookmark named a at the current cursor position
 - <kbd>`a</kbd> go to position of bookmark a
@@ -54,6 +56,7 @@ DOCUMENTATION: https://vim.sourceforge.io/docs.php
 - <kbd>`.</kbd> go to the line that you last edited
 
 **Insert mode**
+---
 - <kbd>i</kbd> start insert mode at cursor
 - <kbd>I</kbd> insert at the beginning of the line
 - <kbd>a</kbd> append after the cursor
@@ -63,6 +66,7 @@ DOCUMENTATION: https://vim.sourceforge.io/docs.php
 - <kbd>Esc</kbd> exit insert mode
 
 **Editing**
+---
 - <kbd>r</kbd> replace a single character (does not use insert mode)
 - <kbd>R</kbd> enter Insert mode, replacing characters rather than inserting
 - <kbd>J</kbd> join line below to the current one
@@ -92,6 +96,7 @@ DOCUMENTATION: https://vim.sourceforge.io/docs.php
 - <kbd>:r !{cmd}</kbd> execute {cmd} and insert its standard output below the cursor.
 
 **Deleting Text**
+---
 - <kbd>x</kbd> delete current character
 - <kbd>X</kbd> delete previous character
 - <kbd>dw</kbd> delete the current word
@@ -101,6 +106,7 @@ DOCUMENTATION: https://vim.sourceforge.io/docs.php
 - <kbd>:[range]d</kbd> delete [range] lines
 
 **Copy and Paste Text**
+---
 - <kbd>yw</kbd> yank word
 - <kbd>yy</kbd> yank (copy) a line
 - <kbd>2yy</kbd> yank 2 lines
@@ -119,12 +125,14 @@ DOCUMENTATION: https://vim.sourceforge.io/docs.php
 - <kbd>:[line]put x</kbd> put the text from register x after [line]
 
 **Macros**
+---
 - <kbd>qa</kbd> start recording macro 'a'
 - <kbd>q</kbd> end recording macro
 - <kbd>@a</kbd> replay macro 'a'
 - <kbd>@:</kbd> replay last command
 
 **Visual Mode**
+---
 - <kbd>v</kbd> start visual mode, mark lines, then do command (such as y-yank)
 - <kbd>V</kbd> start linewise visual mode
 - <kbd>o</kbd> move to other end of marked area
@@ -153,6 +161,7 @@ Visual mode shortcuts
 - <kbd>vi'</kbd> selects text between single quotes
 
 **Spelling**
+---
 - <kbd>]s</kbd> next misspelled word
 - <kbd>[s</kbd> previous misspelled word
 - <kbd>zg</kbd> add word to wordlist
@@ -160,6 +169,7 @@ Visual mode shortcuts
 - <kbd>z=</kbd> suggest word
 
 **Exiting**
+---
 - <kbd>:q</kbd> quit Vim. This fails when changes have been made.
 - <kbd>:q!</kbd> quit without writing.
 - <kbd>:cq</kbd> quit always, without writing.
@@ -173,6 +183,7 @@ Visual mode shortcuts
 - <kbd>ZQ</kbd> quit current file and exit (same as ":q!").
 
 **Search and Replace**
+---
 - <kbd>/pattern</kbd> search for pattern
 - <kbd>?pattern</kbd> search backward for pattern
 - <kbd>n</kbd> repeat search in same direction
@@ -186,6 +197,7 @@ Visual mode shortcuts
 - <kbd>:argdo %s/old/new/gc | wq</kbd> open multiple files and run this command to replace old with new in every file with confirmation, save and quit
 
 **Multiple Files**
+---
 - <kbd>:e filename</kbd> edit a file in a new buffer
 - <kbd>:tabe filename</kbd> edit a file in a new tab (Vim7, gVim)
 - <kbd>:ls</kbd> list all buffers
@@ -198,6 +210,7 @@ Visual mode shortcuts
 - <kbd>:[range]bufdo <command> run 'command(s)' for buffers in 'range'
 
 **Windows**
+---
 - <kbd>:sp f</kbd> split open f
 - <kbd>:vsp f</kbd> vsplit open f
 - <kbd>CTRL-w</kbd><kbd>s</kbd> split windows
@@ -218,6 +231,7 @@ Visual mode shortcuts
 - <kbd>zz</kbd> Centers the window to the current line
 
 **Quickfix Window**
+---
 - <kbd>copen</kbd> open quickfix window
 - <kbd>cclose</kbd> close quickfix window
 - <kbd>cc [nr]</kbd> display error [nr]
@@ -227,6 +241,7 @@ Visual mode shortcuts
 - <kbd>[count]cp</kbd> display [count] previous error
 
 **Programming**
+---
 - <kbd>%</kbd> show matching brace, bracket, or parenthese
 - <kbd>gf</kbd> edit the file whose name is under or after the cursor
 - <kbd>gd</kbd> when the cursor is on a local variable or function, jump to its declaration
@@ -236,6 +251,7 @@ Visual mode shortcuts
 - <kbd>CTRL-i</kbd> move to more recent position you were at
 
 **Plugins > Ack**
+---
 - <kbd>:Ack</kbd> Search recursively in directory
 - <kbd>o</kbd> to open (same as enter)
 - <kbd>go</kbd> to preview file (open but maintain focus on ack.vim results)
@@ -244,27 +260,33 @@ Visual mode shortcuts
 - <kbd>q</kbd> to close the quickfix window
 
 **Plugins > Cheat**
+---
 - <kbd>:Cheat</kbd> open cheat sheet (with autocomplete)
 - <kbd>(leader) ch</kbd> open cheat sheet for word under the cursor
 
 **Plugins > Gist**
+---
 - <kbd>:Gist</kbd> post whole text to gist
 - <kbd>:Gist XXXXX</kbd> get gist XXXXX
 - <kbd>:Gist -l</kbd> list my gists
 
 **Plugins > Gundo**
+---
 - <kbd>:GundoToggle</kbd> show undo tree
 
 **Plugins > Lustyjuggler**
+---
 - <kbd>:LustyFile</kbd> fuzzy file finder
 
 **Plugins > Nerdcommenter**
+---
 
 - <kbd>LEADER cc</kbd> comment out line(s)
 - <kbd>LEADER c<space></kbd> toggle the comment state of the selected line(s)
 
 
 **Plugins > NerdTree**
+---
 
 
 - <kbd>:NERDTreeToggle</kbd> show / hide file browser
@@ -330,10 +352,12 @@ OTHER
 - <kbd>?</kbd> toggle help
 
 **Plugins > Sparkup**
+---
 <kbd>CTRL-e</kbd> execute sparkup (zen coding expansion)
 <kbd>CTRL-n</kbd> jump to the next empty tag / attribute
 
 **Plugins > Surround**
+---
 - <kbd>cs'"</kbd> change surrounding quotes to double-quotes
 - <kbd>cs(}</kbd> change surrounding parens to braces 
 - <kbd>cs({</kbd> change surrounding parens to braces with space
@@ -343,15 +367,18 @@ OTHER
 - <kbd>vees'</kbd> surround 2 words (ee) with quotes '
 
 **Plugins > Tagbar**
+---
 
 - <kbd>:Tabularize /,</kbd> line the selected lines up on the commas
 
 **Plugins > Taglist**
+---
 - <kbd>:TlistToggle</kbd> open / close taglist window
 - <kbd>ENTER</kbd> jump to tag or file
 - <kbd>SPACE</kbd> display the tag prototype
 
 **Plugins > Unimpaired**
+---
 - <kbd>[space</kbd> new line above
 - <kbd>]space</kbd> new line below
 - <kbd>[e</kbd> exchange line above
@@ -364,6 +391,7 @@ OTHER
 - <kbd>]Q</kbd> jump to last quickfix item
 
 **plugins > vim-fugitive**
+---
 - <kbd>:Git</kbd> run a git command
 - <kbd>:Gstatus</kbd> git status : - to (un)stage , p to patch, C to commit
 - <kbd>:Gcommit</kbd> git commit
@@ -377,12 +405,15 @@ OTHER
 - <kbd>:Gbrowse</kbd> open github
 
 **plugins > vim-gitgutter**
+---
 - <kbd>:Mm</kbd> preview markdown document in webbrowser
 
 **plugins > vim-peepopen**
+---
 <kbd>LEADEF</kbd> popen the current directory with the peepopen application (fuzzy search)
 
 **plugins > vim-symfony**
+---
 - <kbd>:Sview</kbd> open template file
 - <kbd>:Saction</kbd> open action file
 - <kbd>:Smodel</kbd> open model file
